@@ -60,7 +60,7 @@ npm run dev
 
 📖 Documentação da API
 A documentação detalhada dos endpoints (Swagger) pode ser acessada em:
-http://localhost:3001/api-docs (ou a rota definida no seu arquivo de rotas).
+http://localhost:3001/api-docs
 
 📂 Estrutura de Pastas (Padrão MVC)
 Plaintext
